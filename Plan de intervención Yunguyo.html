@@ -1,0 +1,606 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Plan de intervención Yunguyo</title>
+<meta name="claude:search" content="Presentación interactiva de diapositivas sobre un plan de intervención social para personas adultas mayores del distrito de Yunguyo, Puno. Se recorre con flechas o deslizando: diagnóstico, objetivos, estrategias, cronograma, indicadores, presupuesto, riesgos, ética y validación. Estilo de trabajo académico de Trabajo Social con colores del altiplano.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* Concepto: diapositivas horizontales con textura de tejido altiplánico (chakana y escalonados), azul lago, oro de ichu y magenta aimara. */
+:root{
+  --bg:#EEF3F6; --surface:#FFFFFF; --surface2:#E2EAF0; --fg:#11243A; --muted:#4A6076; --line:#C8D5DF;
+  --lake:#0F5C8A; --on-lake:#FFFFFF; --gold:#C98A12; --mag:#B02A62; --teal:#12806F;
+  --hi:#C23B3B; --mid:#D9981E; --lo:#12806F;
+  --display:'Bricolage Grotesque','Trebuchet MS',system-ui,sans-serif;
+  --body:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1724; --surface:#12263A; --surface2:#183249; --fg:#E8F0F7; --muted:#9FB3C7; --line:#264359;
+    --lake:#5BB4E8; --on-lake:#0A1724; --gold:#F0B83A; --mag:#F27AA8; --teal:#4CC9B0;
+    --hi:#F0716B; --mid:#F0B83A; --lo:#4CC9B0; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1724; --surface:#12263A; --surface2:#183249; --fg:#E8F0F7; --muted:#9FB3C7; --line:#264359;
+  --lake:#5BB4E8; --on-lake:#0A1724; --gold:#F0B83A; --mag:#F27AA8; --teal:#4CC9B0;
+  --hi:#F0716B; --mid:#F0B83A; --lo:#4CC9B0; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.5;overflow:hidden}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.08;letter-spacing:-.01em}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+#app{height:100%;display:flex;flex-direction:column;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{display:flex;align-items:center;gap:12px;padding-block:10px 8px;min-width:0}
+.brand{font-family:var(--display);font-weight:700;font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}
+.brand b{color:var(--mag)}
+.ibtn{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.85rem}
+.ibtn:hover{border-color:var(--lake)}
+.bar{height:4px;background:var(--surface2);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;width:5%;background:linear-gradient(90deg,var(--lake),var(--mag),var(--gold));transition:width .4s ease}
+.deck{flex:1;min-height:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;height:100%;overflow-y:auto;padding:clamp(14px,3vw,34px) clamp(2px,3vw,40px) 24px}
+.wrap{max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:20px;min-height:100%}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mag)}
+.slide h2{font-size:clamp(1.7rem,4.2vw,2.9rem);font-weight:800}
+.lead{color:var(--muted);font-size:clamp(1rem,1.7vw,1.15rem);max-width:68ch}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}
+.card h3{font-size:1.1rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.95rem}
+.hover{transition:transform .2s,border-color .2s}
+.hover:hover{transform:translateY(-3px);border-color:var(--lake)}
+.big{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,5.5vw,3.8rem);line-height:1;color:var(--lake);font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--surface2);color:var(--fg)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.9rem}
+.tab[aria-selected="true"]{background:var(--lake);color:var(--on-lake);border-color:var(--lake)}
+.panel[hidden]{display:none!important}
+.anim .rise{animation:rise .6s both}
+.anim .rise:nth-child(2){animation-delay:.08s}.anim .rise:nth-child(3){animation-delay:.16s}.anim .rise:nth-child(4){animation-delay:.24s}.anim .rise:nth-child(5){animation-delay:.32s}.anim .rise:nth-child(6){animation-delay:.4s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.nav{display:flex;align-items:center;gap:10px;padding-block:8px 10px}
+.nbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);font-size:1.2rem;font-weight:700;flex:none}
+.nbtn:hover:not(:disabled){background:var(--lake);color:var(--on-lake);border-color:var(--lake)}
+.nbtn:disabled{opacity:.35;cursor:default}
+.where{flex:1;text-align:center;font-size:.85rem;color:var(--muted);min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.where b{color:var(--fg);font-variant-numeric:tabular-nums}
+/* portada */
+.cover{justify-content:center;position:relative}
+.cover h1{font-size:clamp(2.3rem,7vw,5rem);font-weight:800;max-width:14ch}
+.cover h1 em{font-style:normal;color:var(--mag)}
+.chakana{position:absolute;right:0;top:50%;width:clamp(150px,30vw,340px);transform:translateY(-50%);opacity:.9;pointer-events:none;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:translateY(-50%) rotate(360deg)}}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--muted);font-size:.95rem}
+.meta b{color:var(--fg)}
+.steps{height:10px;width:min(260px,60%);background:repeating-linear-gradient(90deg,var(--gold) 0 18px,transparent 18px 26px)}
+/* índice */
+.idx{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.idx button{display:flex;gap:12px;align-items:center;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.idx button:hover{border-color:var(--mag);transform:translateX(3px)}
+.idx span{font-family:var(--display);font-weight:800;color:var(--mag);min-width:2ch;font-variant-numeric:tabular-nums}
+/* personas */
+.people{display:grid;grid-template-columns:repeat(20,1fr);gap:5px;max-width:520px}
+.people i{aspect-ratio:1;border-radius:50%;background:var(--surface2)}
+.people i.on{background:var(--mag)}
+.people i.half{background:linear-gradient(90deg,var(--mag) 50%,var(--surface2) 50%)}
+.anim .people i{animation:pop .4s both}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.stats{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat small{display:block;color:var(--muted);margin-top:6px}
+/* medidores */
+.meter{height:14px;border-radius:8px;background:var(--surface2);overflow:hidden;margin-top:8px}
+.meter i{display:block;height:100%;border-radius:8px;background:var(--teal);width:0;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.mrow{display:grid;gap:4px}
+.mrow .lab{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:.95rem}
+.mrow .lab span:last-child{font-variant-numeric:tabular-nums;color:var(--lake)}
+/* de-a */
+.shift{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center}
+.shift div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0}
+.shift div:last-child{border-color:var(--teal)}
+.shift b{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.arr{font-size:1.6rem;color:var(--mag);font-weight:800}
+@media (max-width:600px){.shift{grid-template-columns:1fr}.arr{transform:rotate(90deg);text-align:center}}
+/* tablas */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--display);font-size:.95rem;position:sticky;top:0;background:var(--surface2)}
+td:first-child{font-weight:700;width:22%}
+tr:last-child td{border-bottom:0}
+.c1 th.c1,.c1 td.c1{background:color-mix(in srgb,var(--lake) 9%,transparent)}
+.c2 th.c2,.c2 td.c2{background:color-mix(in srgb,var(--mag) 8%,transparent)}
+table.only1 .c2,table.only2 .c1{display:none}
+/* gantt */
+.gantt{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;overflow-x:auto}
+.gin{min-width:620px;display:grid;grid-template-columns:150px repeat(10,1fr);gap:4px 3px;align-items:center}
+.gh{font-size:.72rem;font-weight:700;color:var(--muted);text-align:center}
+.glab{font-weight:600;font-size:.85rem;text-align:left;border:0;background:none;padding:6px 4px;line-height:1.2}
+.gbar{height:30px;border-radius:8px;background:var(--lake);opacity:.9;transform-origin:left;cursor:pointer;border:0;padding:0}
+.anim .gbar{animation:grow .7s both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.grow-sel .glab{color:var(--mag)}
+.gbar[aria-pressed="true"]{background:var(--mag);opacity:1;box-shadow:0 0 0 3px color-mix(in srgb,var(--mag) 30%,transparent)}
+.gdet{border-left:5px solid var(--mag)}
+.gdet dl{display:grid;grid-template-columns:130px 1fr;gap:8px 14px;margin:10px 0 0;font-size:.92rem}
+.gdet dt{font-weight:700;color:var(--muted)}.gdet dd{margin:0}
+.gdet ul{margin:0;padding-left:18px}
+@media (max-width:600px){.gdet dl{grid-template-columns:1fr}}
+/* indicadores */
+.ind{display:flex;flex-direction:column;gap:8px}
+.ind .goal{font-family:var(--display);font-weight:800;font-size:1.7rem;color:var(--teal);line-height:1}
+.ind .base{font-size:.78rem}
+.ind dl{margin:0;display:grid;gap:2px;font-size:.85rem;color:var(--muted)}
+.ind dt{font-weight:700;color:var(--fg);margin-top:6px;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+.ind dd{margin:0}
+/* presupuesto */
+.brow{display:grid;grid-template-columns:minmax(110px,170px) 1fr 90px;gap:10px;align-items:center;padding:6px 8px;border-radius:10px;border:0;background:none;text-align:left;width:100%}
+.brow:hover,.brow[aria-pressed="true"]{background:var(--surface2)}
+.brow .t{height:22px;background:var(--surface2);border-radius:6px;overflow:hidden}
+.brow .t i{display:block;height:100%;background:var(--gold);width:0;border-radius:6px;transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.brow[aria-pressed="true"] .t i{background:var(--mag)}
+.brow b{font-variant-numeric:tabular-nums;text-align:right}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:2px solid var(--fg);padding:12px 8px 0}
+@media (max-width:520px){.brow{grid-template-columns:1fr 80px}.brow .t{grid-column:1/-1;order:3}}
+/* riesgos */
+.rk{display:grid;grid-template-columns:auto repeat(3,1fr);gap:6px;max-width:520px}
+.rk .ax{font-size:.74rem;color:var(--muted);font-weight:700;display:flex;align-items:center;justify-content:center;text-align:center;padding:2px}
+.cell{min-height:86px;border-radius:12px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;align-content:center;justify-content:center;border:1px solid transparent}
+.cell.hi{background:color-mix(in srgb,var(--hi) 22%,var(--surface))}
+.cell.mid{background:color-mix(in srgb,var(--mid) 24%,var(--surface))}
+.cell.lo{background:color-mix(in srgb,var(--lo) 20%,var(--surface))}
+.chip{width:36px;height:36px;border-radius:50%;border:2px solid var(--fg);background:var(--surface);font-weight:800;font-size:.85rem}
+.chip:hover{transform:scale(1.12)}
+.chip[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.rkwrap{display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:20px;align-items:start}
+@media (max-width:860px){.rkwrap{grid-template-columns:1fr}}
+.lvl{display:inline-block;font-size:.75rem;font-weight:800;padding:3px 10px;border-radius:999px;color:#fff}
+.lvl.hi{background:var(--hi)}.lvl.mid{background:#B07A0E}.lvl.lo{background:var(--lo)}
+.rdet h3{font-size:1.15rem;margin:8px 0}
+.rdet h4{margin:10px 0 2px;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mag)}
+.rdet p{color:var(--fg);font-size:.93rem}
+/* ética */
+.k{display:flex;gap:12px}
+.k .ltr{flex:none;width:34px;height:34px;border-radius:10px;background:var(--lake);color:var(--on-lake);font-family:var(--display);font-weight:800;display:grid;place-items:center}
+.k.acc .ltr{background:var(--gold);color:#1a1200}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap}
+.pend{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:14px}
+.pend .box{flex:none;width:24px;height:24px;border-radius:7px;border:2px solid var(--muted);display:grid;place-items:center;font-weight:800;color:transparent}
+.pend[aria-pressed="true"]{border-color:var(--teal)}
+.pend[aria-pressed="true"] .box{background:var(--teal);border-color:var(--teal);color:#fff}
+.pend[aria-pressed="true"] span.tx{text-decoration:line-through;color:var(--muted)}
+.end h2{font-size:clamp(2rem,5.5vw,3.6rem)}
+.pillars{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.pillar{border-radius:16px;padding:20px;color:var(--on-lake);background:var(--lake)}
+.pillar:nth-child(2){background:var(--mag);color:#fff}
+.pillar:nth-child(3){background:var(--teal);color:#fff}
+:root[data-theme="dark"] .pillar:nth-child(2),:root[data-theme="dark"] .pillar:nth-child(3){color:#0A1724}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pillar:nth-child(2),:root:not([data-theme="light"]) .pillar:nth-child(3){color:#0A1724}}
+.pillar h3{font-size:1.25rem;margin-bottom:6px}.pillar p{font-size:.95rem;opacity:.95}
+.quote{font-family:var(--display);font-size:clamp(1.3rem,3vw,2rem);font-weight:700;line-height:1.25;max-width:26ch}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.chakana{animation:none!important}}
+</style>
+
+<div id="app">
+  <header class="top">
+    <div class="brand">Plan de intervención · <b>Yunguyo</b></div>
+    <button class="ibtn" id="toIndex" type="button">Índice</button>
+    <button class="ibtn" id="theme" type="button" aria-label="Cambiar entre tema claro y oscuro">Tema</button>
+  </header>
+  <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+
+  <main class="deck" id="deck" tabindex="0" aria-label="Diapositivas">
+
+    <!-- 1 Portada -->
+    <section class="slide" data-title="Portada"><div class="wrap cover">
+      <svg class="chakana" viewBox="0 0 100 100" aria-hidden="true"><path d="M35 0H65V20H80V35H100V65H80V80H65V100H35V80H20V65H0V35H20V20H35Z" fill="var(--lake)"/><path d="M40 12H60V28H72V40H88V60H72V72H60V88H40V72H28V60H12V40H28V28H40Z" fill="var(--gold)"/><path d="M44 32H56V44H68V56H56V68H44V56H32V44H44Z" fill="var(--mag)"/><circle cx="50" cy="50" r="5" fill="var(--bg)"/></svg>
+      <div class="steps rise"></div>
+      <div class="eyebrow rise">Bienestar Social y Trabajo Social</div>
+      <h1 class="rise">Plan de intervención con <em>personas adultas mayores</em></h1>
+      <p class="lead rise">Distrito de Yunguyo, provincia de Yunguyo, Puno. Diseño de una propuesta para reducir la soledad y la desprotección con apoyo de la familia, la comunidad y los servicios locales.</p>
+      <div class="meta rise">
+        <span><b>Universidad Nacional del Altiplano</b> · Escuela Profesional de Trabajo Social</span>
+        <span><b>Docente:</b> Zuñiga Vasquez, María Emma</span>
+        <span>Puno, Perú · 2026</span>
+      </div>
+      <div class="meta rise"><span><b>Integrantes:</b> Pinto Sanchez, María Fernanda · Ccori Miranda, Nery Nayely · Gomez Maquera, Melania Eva · Aza Cahuari, Greisy Lizbeth</span></div>
+      <p class="meta rise"><span>Usa las flechas del teclado, los botones de abajo o desliza hacia el lado.</span></p>
+    </div></section>
+
+    <!-- 2 Índice -->
+    <section class="slide" data-title="Índice"><div class="wrap">
+      <div class="eyebrow">Recorrido</div>
+      <h2>¿Qué vas a ver?</h2>
+      <p class="lead">Toca cualquier tema para ir directo a esa parte de la presentación.</p>
+      <div class="idx" id="idx"></div>
+    </div></section>
+
+    <!-- 3 Contexto -->
+    <section class="slide" data-title="Contexto del distrito"><div class="wrap">
+      <div class="eyebrow">Fase 1 · Recuperación diagnóstica</div>
+      <h2>Yunguyo: altiplano, lago y frontera</h2>
+      <p class="lead">Distrito en el extremo suroriental del altiplano puneño, cerca del lago Titicaca y del paso fronterizo de Kasani con Bolivia. El plan trabaja todo el territorio, urbano y rural, y se centra en las personas de 60 años a más (Ley N.º 30490).</p>
+      <div class="stats">
+        <div class="stat rise"><div class="big"><span class="count" data-to="24515">24 515</span></div><small>habitantes del distrito (Censo 2017)</small></div>
+        <div class="stat rise"><div class="big"><span class="count" data-to="3343">3 343</span></div><small>personas de 65 años a más</small></div>
+        <div class="stat rise"><div class="big"><span class="count" data-to="13.5" data-dec="1">13,5</span> %</div><small>de la población distrital</small></div>
+        <div class="stat rise"><div class="big"><span class="count" data-to="3839">3 839</span></div><small>metros sobre el nivel del mar</small></div>
+      </div>
+      <div class="card">
+        <h3>Si Yunguyo fueran 100 personas…</h3>
+        <p style="margin-bottom:12px">Aproximadamente 13 o 14 tendrían 65 años o más. Son quienes con más frecuencia viven solas, lejos de los servicios o sin ingresos propios.</p>
+        <div class="people" id="people" aria-hidden="true"></div>
+      </div>
+    </div></section>
+
+    <!-- 4 Necesidad -->
+    <section class="slide" data-title="Necesidad priorizada"><div class="wrap">
+      <div class="eyebrow">Fase 1 · Recuperación diagnóstica</div>
+      <h2>La necesidad que prioriza el plan</h2>
+      <div class="card" style="border-left:6px solid var(--mag)">
+        <p class="quote" style="max-width:40ch;color:var(--fg);font-size:clamp(1.2rem,2.6vw,1.7rem)">Debilitamiento de las redes de apoyo familiar y comunitario y desprotección integral de las personas adultas mayores.</p>
+        <p style="margin-top:10px">Se expresa en soledad, vulnerabilidad económica y acceso limitado a servicios de salud y protección social.</p>
+      </div>
+      <div class="grid">
+        <div class="card hover"><h3>Quiénes están afectados</h3><p>Personas adultas mayores de las zonas urbana y rural de Yunguyo.</p></div>
+        <div class="card hover"><h3>Mayor vulnerabilidad</h3><p>Mujeres mayores rurales, personas que viven solas y personas con alguna discapacidad.</p></div>
+      </div>
+    </div></section>
+
+    <!-- 5 Evidencia -->
+    <section class="slide" data-title="Evidencia"><div class="wrap">
+      <div class="eyebrow">Fase 1 · Evidencia</div>
+      <h2>Lo que dicen los datos</h2>
+      <div class="tabs" role="tablist" id="evTabs"></div>
+      <div id="evPanels"></div>
+    </div></section>
+
+    <!-- 6 Factores -->
+    <section class="slide" data-title="Factores asociados"><div class="wrap">
+      <div class="eyebrow">Fase 1 · Factores asociados</div>
+      <h2>¿Por qué ocurre?</h2>
+      <p class="lead">Cuatro factores se combinan y explican por qué muchas personas mayores quedan sin compañía ni acceso oportuno a servicios.</p>
+      <div class="grid">
+        <div class="card hover rise"><span class="tag">Migración</span><h3 style="margin-top:10px">Hijos y familiares que se van</h3><p>Traslado hacia Puno, Juliaca, Arequipa, Lima o Bolivia. Quedan hogares de una sola persona y menos cuidado cotidiano.</p></div>
+        <div class="card hover rise"><span class="tag">Geografía</span><h3 style="margin-top:10px">Distancias y vías rurales</h3><p>Encarecen el traslado y retrasan la atención médica oportuna.</p></div>
+        <div class="card hover rise"><span class="tag">Idioma y educación</span><h3 style="margin-top:10px">Aimara y analfabetismo</h3><p>Dificultan los trámites y el acceso a información sobre derechos y programas sociales.</p></div>
+        <div class="card hover rise"><span class="tag">Instituciones</span><h3 style="margin-top:10px">Pocos especialistas</h3><p>Escasean profesionales en salud mental y gerontología con pertinencia cultural y lingüística en aimara.</p></div>
+      </div>
+    </div></section>
+
+    <!-- 7 Recursos -->
+    <section class="slide" data-title="Recursos y activos"><div class="wrap">
+      <div class="eyebrow">Fase 1 · Recursos y activos</div>
+      <h2>Lo que Yunguyo ya tiene</h2>
+      <p class="lead">El plan no parte de cero: se apoya en la cultura, la organización social y los servicios existentes.</p>
+      <div class="grid">
+        <div class="card hover"><h3 style="color:var(--gold)">Culturales y comunitarios</h3><p>Reciprocidad y apoyo mutuo (ayni y minka), identidad aimara, saberes locales y medicina tradicional.</p></div>
+        <div class="card hover"><h3 style="color:var(--teal)">Organización social</h3><p>Juntas vecinales, autoridades comunales, tenientes gobernadores, Comités de Vaso de Leche y comedores populares.</p></div>
+        <div class="card hover"><h3 style="color:var(--lake)">Instituciones y programas</h3><p>Municipalidad Provincial (Desarrollo Social, DEMUNA, OMAPED), Hospital de Apoyo II-1, Centro de Salud Mental Comunitario San Francisco de Borja, Pensión 65, CEM, EsSalud y la MCLCP.</p></div>
+      </div>
+    </div></section>
+
+    <!-- 8 Pendiente -->
+    <section class="slide" data-title="Información pendiente"><div class="wrap">
+      <div class="eyebrow">Fase 1 · Vacíos del diagnóstico</div>
+      <h2>Lo que falta saber</h2>
+      <p class="lead">Estos datos se levantarán con el registro participativo de los meses 1 y 2. Marca cada punto a medida que se vaya completando.</p>
+      <div class="grid" id="pend" style="grid-template-columns:repeat(auto-fit,minmax(290px,1fr))"></div>
+      <p class="lead" id="pendCount" aria-live="polite"></p>
+    </div></section>
+
+    <!-- 9 Objetivo general -->
+    <section class="slide" data-title="Objetivo general"><div class="wrap">
+      <div class="eyebrow">Fase 2 · Formulación de objetivos</div>
+      <h2>Objetivo general</h2>
+      <p class="quote" style="max-width:34ch">Mejorar el bienestar y la calidad de vida de las personas adultas mayores de Yunguyo, reduciendo su soledad y desprotección.</p>
+      <p class="lead">Se logra por tres caminos que se refuerzan entre sí:</p>
+      <div class="pillars">
+        <div class="pillar rise"><h3>Redes de apoyo</h3><p>Fortalecer el acompañamiento de la familia y la comunidad.</p></div>
+        <div class="pillar rise"><h3>Servicios</h3><p>Mejor acceso a salud y a protección social.</p></div>
+        <div class="pillar rise"><h3>Participación</h3><p>Presencia y reconocimiento en la vida comunitaria.</p></div>
+      </div>
+    </div></section>
+
+    <!-- 10 Objetivos específicos -->
+    <section class="slide" data-title="Objetivos específicos y metas"><div class="wrap">
+      <div class="eyebrow">Fase 2 · Objetivos, metas y resultados</div>
+      <h2>Tres objetivos, tres metas</h2>
+      <div class="tabs" role="tablist" id="obTabs"></div>
+      <div id="obPanels"></div>
+    </div></section>
+
+    <!-- 11 Estrategias -->
+    <section class="slide" data-title="Comparación de estrategias"><div class="wrap">
+      <div class="eyebrow">Fase 3 · Comparación de estrategias</div>
+      <h2>Dos caminos posibles</h2>
+      <div class="grid">
+        <div class="card" style="border-top:5px solid var(--lake)"><span class="tag">Estrategia 1</span><h3 style="margin-top:10px">Atención y acompañamiento integral</h3><p>Orientación, acompañamiento y atención social según salud, situación económica y condiciones familiares. Incluye jornadas de orientación, visitas domiciliarias y coordinación con instituciones locales.</p></div>
+        <div class="card" style="border-top:5px solid var(--mag)"><span class="tag">Estrategia 2</span><h3 style="margin-top:10px">Participación e integración comunitaria</h3><p>Actividades recreativas, culturales, educativas y de integración: encuentros comunitarios, talleres, actividad física adecuada e intercambio de experiencias para evitar el aislamiento.</p></div>
+      </div>
+      <div class="tabs" role="group" aria-label="Qué estrategia mostrar">
+        <button class="tab" type="button" data-cmp="both" aria-selected="true">Comparar ambas</button>
+        <button class="tab" type="button" data-cmp="only1" aria-selected="false">Solo estrategia 1</button>
+        <button class="tab" type="button" data-cmp="only2" aria-selected="false">Solo estrategia 2</button>
+      </div>
+      <div class="scroll"><table id="cmp" class="c1 c2"><thead><tr><th>Criterio</th><th class="c1">1 · Atención y acompañamiento</th><th class="c2">2 · Participación e integración</th></tr></thead><tbody id="cmpBody"></tbody></table></div>
+    </div></section>
+
+    <!-- 12 Cronograma -->
+    <section class="slide" data-title="Plan de acción"><div class="wrap">
+      <div class="eyebrow">Fase 4 · Plan de acción</div>
+      <h2>Seis líneas de acción en diez meses</h2>
+      <p class="lead">Toca una barra para ver sus actividades, productos, responsables y recursos.</p>
+      <div class="gantt"><div class="gin" id="gantt"></div></div>
+      <div class="card gdet" id="gdet" aria-live="polite"></div>
+    </div></section>
+
+    <!-- 13 Indicadores -->
+    <section class="slide" data-title="Seguimiento e indicadores"><div class="wrap">
+      <div class="eyebrow">Fase 5 · Seguimiento</div>
+      <h2>¿Cómo sabremos si funciona?</h2>
+      <p class="lead">Cada línea de acción tiene un indicador, una meta y una fuente de verificación. Las líneas de base se levantan al inicio ("por levantar").</p>
+      <div class="grid" id="inds"></div>
+    </div></section>
+
+    <!-- 14 Presupuesto -->
+    <section class="slide" data-title="Presupuesto preliminar"><div class="wrap">
+      <div class="eyebrow">Fase 5 · Presupuesto preliminar</div>
+      <h2>¿Cuánto cuesta?</h2>
+      <p class="lead">Toca un rubro para ver su detalle. Los refrigerios y los materiales de talleres concentran más de la mitad del gasto.</p>
+      <div class="card" style="padding:12px"><div id="budget"></div>
+        <div class="total"><span style="font-weight:700">Total del plan</span><span class="big" style="color:var(--fg)" id="btotal">S/ 4 725.00</span></div>
+      </div>
+      <div class="card" id="bdet" aria-live="polite"></div>
+    </div></section>
+
+    <!-- 15 Riesgos -->
+    <section class="slide" data-title="Matriz de riesgos"><div class="wrap">
+      <div class="eyebrow">Fase 5 · Matriz de riesgos</div>
+      <h2>Lo que podría salir mal</h2>
+      <p class="lead">Nivel = probabilidad × impacto. De 1 a 2 es bajo, de 3 a 4 medio y de 6 a 9 alto. Los riesgos altos se atienden primero. Toca un número para ver su detalle.</p>
+      <div class="rkwrap">
+        <div><div class="rk" id="rk"></div></div>
+        <div class="card rdet" id="rdet" aria-live="polite"></div>
+      </div>
+    </div></section>
+
+    <!-- 16 Ética -->
+    <section class="slide" data-title="Medidas éticas"><div class="wrap">
+      <div class="eyebrow">Medidas éticas</div>
+      <h2>Cómo cuidamos a las personas</h2>
+      <p class="lead">Principios para respetar la dignidad, los derechos y la participación voluntaria de la población.</p>
+      <div class="grid" id="etica"></div>
+    </div></section>
+
+    <!-- 17 Accesibilidad -->
+    <section class="slide" data-title="Medidas de accesibilidad"><div class="wrap">
+      <div class="eyebrow">Medidas de accesibilidad</div>
+      <h2>Que nadie se quede fuera</h2>
+      <p class="lead">Medidas para reducir barreras físicas, comunicacionales, sociales y económicas.</p>
+      <div class="grid" id="acces"></div>
+    </div></section>
+
+    <!-- 18 Validación -->
+    <section class="slide" data-title="Validación con actores locales"><div class="wrap">
+      <div class="eyebrow">Validación participativa</div>
+      <h2>Antes de ejecutar, lo conversamos</h2>
+      <p class="lead">Se propone validar las estrategias con quienes viven y sostienen el territorio, para comprobar que respondan a las necesidades del diagnóstico.</p>
+      <div class="grid">
+        <div class="card hover"><h3>Personas adultas mayores</h3><p>Participantes principales: expresan necesidades, expectativas y opiniones.</p></div>
+        <div class="card hover"><h3>Familiares y cuidadores</h3><p>Aportan las dificultades y los apoyos que hacen falta.</p></div>
+        <div class="card hover"><h3>Municipalidad Provincial</h3><p>Opinión y orientación de las áreas de desarrollo social y atención al adulto mayor.</p></div>
+        <div class="card hover"><h3>Organizaciones sociales y comunitarias</h3><p>Representantes que pueden contribuir a la participación e integración.</p></div>
+        <div class="card hover"><h3>Salud y servicios sociales</h3><p>Opinión técnica sobre atención, orientación y coordinación institucional.</p></div>
+      </div>
+      <div class="pillars">
+        <div class="pillar rise"><h3>Reuniones participativas</h3><p>Presentar las estrategias y recoger sugerencias.</p></div>
+        <div class="pillar rise"><h3>Entrevistas breves</h3><p>Conocer expectativas de personas mayores, familias e instituciones.</p></div>
+        <div class="pillar rise"><h3>Revisión de la propuesta</h3><p>Ajustar actividades, recursos y responsables.</p></div>
+      </div>
+    </div></section>
+
+    <!-- 19 Cierre -->
+    <section class="slide end" data-title="Cierre"><div class="wrap" style="justify-content:center">
+      <div class="steps"></div>
+      <div class="eyebrow">Resultado esperado</div>
+      <h2>Una propuesta más pertinente a la realidad de Yunguyo</h2>
+      <p class="lead">Con las observaciones de los actores locales se fortalecerá la pertinencia del plan y se promoverá la participación de las personas adultas mayores, sus familias y su comunidad.</p>
+      <p class="quote" style="color:var(--mag)">Ayni y minka: cuidar hoy, ser cuidado mañana.</p>
+      <div class="meta"><span><b>Pinto Sanchez, María Fernanda</b></span><span><b>Ccori Miranda, Nery Nayely</b></span><span><b>Gomez Maquera, Melania Eva</b></span><span><b>Aza Cahuari, Greisy Lizbeth</b></span></div>
+      <div class="meta"><span>Docente: Zuñiga Vasquez, María Emma · UNA Puno · 2026</span></div>
+      <div class="cta-row"><button class="ibtn" type="button" id="restart">Volver al inicio</button></div>
+    </div></section>
+  </main>
+
+  <nav class="nav" aria-label="Navegación de diapositivas">
+    <button class="nbtn" id="prev" type="button" aria-label="Diapositiva anterior">&#8592;</button>
+    <div class="where" id="where"></div>
+    <button class="nbtn" id="next" type="button" aria-label="Diapositiva siguiente">&#8594;</button>
+  </nav>
+</div>
+
+<script>
+(function(){
+var deck=document.getElementById('deck');
+var slides=[].slice.call(deck.querySelectorAll('.slide'));
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var cur=-1;
+function fmt(n,d){var s=n.toFixed(d||0).replace('.',',');var p=s.split(',');p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ');return p.join(',');}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+
+/* ---------- datos ---------- */
+var INDEX=[[3,'Contexto del distrito'],[4,'Necesidad priorizada'],[5,'Evidencia'],[6,'Factores asociados'],[7,'Recursos y activos'],[8,'Información pendiente'],[9,'Objetivo general'],[10,'Objetivos y metas'],[11,'Comparación de estrategias'],[12,'Plan de acción'],[13,'Indicadores'],[14,'Presupuesto'],[15,'Matriz de riesgos'],[16,'Medidas éticas'],[17,'Accesibilidad'],[18,'Validación con actores'],[19,'Cierre']];
+var EV=[
+ {t:'Demografía',items:[['13,5 %','de la población distrital tiene 65 años a más (INEI, 2018)',13.5],['≈ 88','adultos mayores por cada 100 menores de 15 años en la región Puno (Perú21, 2026)',88]],note:'La población envejece y las redes de cuidado no crecen al mismo ritmo.'},
+ {t:'Pobreza y protección',items:[['33,3 % a 57,0 %','pobreza monetaria distrital (INEI, 2020)',57],['90,5 %','informalidad laboral regional (PUCP, 2022)',90.5]],note:'Con tanta informalidad, pocas personas llegan a una pensión contributiva.'},
+ {t:'Educación y barreras',items:[['19,7 % → 15,2 %','analfabetismo provincial entre 2017 y 2025, el más alto de Puno',19.7],['54,0 %','analfabetismo en adultas mayores rurales a nivel nacional (INEI, 2025)',54]],note:'Concentrado en adultos mayores y mujeres rurales: dificulta trámites e información.'},
+ {t:'Discapacidad',items:[['16,0 %','de la población provincial tiene alguna limitación permanente (INEI, 2018)',16]],note:'La movilidad reducida agrava las distancias y los retrasos en la atención.'}
+];
+var PEND=['Cifra exacta de personas de 60 años a más, por sexo y zona urbana o rural (Censo 2025).','Número de adultos mayores que viven solos y su red de cuidadores directos.','Cobertura distrital actualizada de Pensión 65, SIS y EsSalud.','Existencia y estado de un Centro Integral de Atención al Adulto Mayor (CIAM) o de asociaciones de adultos mayores.','Registros de morbilidad, salud mental y denuncias de maltrato o abandono (Red de Salud, CEM, Comisaría PNP).','Percepciones y prioridades de las propias personas mayores, recogidas con instrumentos participativos.'];
+var OB=[
+ {t:'Objetivo 1 · Redes de apoyo',obj:'Fortalecer las redes familiares y comunitarias de apoyo para que quienes hoy están solas o con poco acompañamiento cuenten con compañía y cuidado.',de:'Personas mayores solas o sin apoyo',a:'Personas con una red de apoyo identificada',metas:[['Personas en soledad o desprotección con red de apoyo definida',50]],just:'No se sabe cuántas viven solas, por eso se toma como referencia la mitad del grupo identificado. Se ajustará con el registro participativo y la línea de base.',res:['Registro participativo de personas mayores en soledad o desprotección.','Redes vecinales de acompañamiento con voluntarios y autoridades comunales.','Familias más conscientes de su rol de cuidado.']},
+ {t:'Objetivo 2 · Salud y protección social',obj:'Mejorar el acceso oportuno a servicios de salud física y mental y a programas de protección social, con atención respetuosa de su idioma y su cultura.',de:'Acceso limitado, tardío o desinformado',a:'Personas vinculadas a los servicios que les corresponden',metas:[['Participantes con control de salud realizado',70],['Quienes cumplen requisitos y iniciaron trámite de Pensión 65 o seguro de salud',70]],just:'Meta más alta que la del Objetivo 1 porque se trata de orientar trámites sobre servicios que ya existen. Se ajustará con datos de cobertura de la Red de Salud y de Pensión 65.',res:['Personas mayores orientadas sobre sus derechos y trámites.','Rutas de derivación articuladas con salud, municipalidad y programas sociales.','Atención con enfoque intercultural, en aimara o castellano según cada persona.']},
+ {t:'Objetivo 3 · Participación',obj:'Promover la participación de las personas adultas mayores y el reconocimiento de sus saberes en la vida comunitaria, y que conozcan sus derechos y los servicios disponibles.',de:'Poca visibilidad y participación',a:'Personas mayores que participan y son reconocidas',metas:[['Participantes que asisten a la mayoría de los espacios comunitarios',40],['Participantes que mencionan dos servicios o derechos a los que pueden acudir',60]],just:'La asistencia se fija más baja porque depende de la movilidad y la distancia. Conocer derechos es más alcanzable con información. Se ajustará según lo que decidan las propias personas mayores.',res:['Encuentros de saberes entre generaciones (ayni, minka, medicina tradicional).','Material informativo sencillo en aimara y castellano.','Personas mayores con voz en espacios locales, si lo desean.']}
+];
+var CMP=[['Objetivo','Atender necesidades sociales y orientar a los adultos mayores para mejorar su bienestar.','Fortalecer la participación y las relaciones sociales de los adultos mayores en su comunidad.'],
+['Pertinencia','Responde a necesidades de salud, orientación y acompañamiento social.','Responde a la necesidad de integración, participación y prevención del aislamiento social.'],
+['Participan','Adultos mayores, familiares y profesionales de atención social.','Adultos mayores, familias y miembros de la comunidad.'],
+['Recursos necesarios','Profesionales, materiales informativos, espacios de atención y coordinación con instituciones.','Espacios comunitarios, materiales para talleres y personas facilitadoras.'],
+['Riesgos y dificultades','Limitación de recursos, dificultades de acceso y disponibilidad de servicios.','Poca asistencia, dificultades de movilidad y falta de tiempo.'],
+['Aporte esperado','Mejorar la orientación, el acompañamiento y el acceso a servicios de apoyo.','Fortalecer la integración social, la participación y los vínculos comunitarios.'],
+['Beneficiarios','Adultos mayores que necesitan orientación, acompañamiento y atención social.','Adultos mayores que necesitan fortalecer sus relaciones y participación.'],
+['Viabilidad','Requiere coordinación con instituciones y disponibilidad de profesionales.','Puede desarrollarse con actividades comunitarias y coordinación con organizaciones locales.'],
+['Enfoque cultural','Considera costumbres, experiencias y necesidades particulares de los adultos mayores de Yunguyo.','Respeta la identidad cultural y las tradiciones de la población.'],
+['Sostenibilidad','Requiere continuidad en el acompañamiento y coordinación con servicios locales.','Requiere mantener espacios de encuentro y participación en el tiempo.']];
+var ACT=[
+ {n:'1 · Acceso a salud',a:1,b:4,obj:'Mejorar el acceso oportuno a servicios de salud física y mental.',est:'Campañas de salud y atención itinerante con la Red de Salud Yunguyo, priorizando comunidades alejadas.',acts:['Coordinar fechas y lugares con la Red de Salud, el Hospital de Apoyo y el Centro de Salud Mental Comunitario.','Campañas de control preventivo y orientación en salud mental, en aimara y castellano.','Charlas de autocuidado y alimentación saludable.'],prod:'2 campañas de salud (zona urbana y rural) y registro de adultos mayores atendidos y derivados.',resp:'Red de Salud Yunguyo; Hospital de Apoyo; Centro de Salud Mental Comunitario; estudiantes de Trabajo Social.',rec:'Personal de salud, material informativo bilingüe, movilidad, refrigerios, fichas de registro.',m:'Meses 1 a 4'},
+ {n:'2 · Protección social',a:2,b:5,obj:'Ampliar el acceso a la protección social (Pensión 65 y seguro de salud).',est:'Identificación, orientación y derivación de casos a los programas sociales.',acts:['Identificar adultos mayores sin pensión ni seguro mediante visitas y fichas de caso.','Orientar sobre requisitos y trámites de Pensión 65 y SIS o EsSalud.','Derivar y hacer seguimiento ante el programa y la Municipalidad.'],prod:'Padrón de adultos mayores identificados y casos orientados y derivados con seguimiento.',resp:'Gerencia de Desarrollo Social; Pensión 65 (MIDIS); trabajadoras y trabajadores sociales.',rec:'Fichas de caso, movilidad, útiles de oficina, apoyo de traductor aimara.',m:'Meses 2 a 5'},
+ {n:'3 · Participación y saberes',a:3,b:8,obj:'Promover la participación comunitaria y el reconocimiento de los saberes de las personas adultas mayores.',est:'Espacios recreativos, culturales e intergeneracionales que valoren el ayni, la minka y los saberes tradicionales.',acts:['Conformar un grupo o club de adultos mayores con participación voluntaria.','Desarrollar 6 talleres recreativos y culturales (artesanía, música, memoria local).','Organizar encuentros "Saberes de nuestros mayores" con jóvenes y escolares.'],prod:'Grupo conformado, 6 talleres ejecutados y 2 encuentros intergeneracionales.',resp:'Municipalidad; juntas vecinales; Comités de Vaso de Leche y comedores populares; adultos mayores líderes.',rec:'Local comunal o municipal, materiales de taller, refrigerios, facilitadores.',m:'Meses 3 a 8'},
+ {n:'4 · Apoyo familiar y redes',a:4,b:9,obj:'Fortalecer el apoyo familiar y las redes comunitarias de cuidado.',est:'Sensibilización a familias y cuidadores, y red vecinal de cuidado con jóvenes voluntarios.',acts:['Realizar 4 talleres con familias y cuidadores sobre respeto, compañía y cuidado.','Conformar y capacitar una red de jóvenes voluntarios.','Visitas domiciliarias de compañía a adultos mayores que viven solos.'],prod:'4 talleres realizados, red de voluntarios capacitada y fichas de visitas domiciliarias.',resp:'Estudiantes y docente de Trabajo Social; instituciones educativas; juntas vecinales.',rec:'Material educativo, capacitadores, movilidad, polos o credenciales de voluntarios, refrigerios.',m:'Meses 4 a 9'},
+ {n:'5 · Coordinación',a:1,b:10,obj:'Articular la coordinación entre instituciones, programas sociales y organizaciones comunitarias.',est:'Mesa técnica interinstitucional para la atención integral del adulto mayor.',acts:['Convocar a la Municipalidad, Red de Salud, Pensión 65, CEM, DEMUNA y organizaciones.','Elaborar un plan de trabajo conjunto y acuerdos de colaboración.','Realizar reuniones periódicas de seguimiento.'],prod:'Mesa técnica conformada, plan de trabajo y actas de reunión.',resp:'Municipalidad Provincial de Yunguyo; Gerencia de Desarrollo Social; Red de Salud; MCLCP.',rec:'Sala de reuniones, convocatorias, actas, material de oficina.',m:'Meses 1 a 10 (reuniones mensuales)'},
+ {n:'6 · Derechos y buen trato',a:5,b:10,obj:'Difundir los derechos de las personas adultas mayores y prevenir el maltrato y el abandono.',est:'Sensibilización sobre buen trato y difusión de rutas de atención ante situaciones de violencia.',acts:['Elaborar material informativo bilingüe (aimara y castellano) sobre derechos y buen trato.','Realizar 3 charlas en comunidades, mercados y centros de salud.','Difundir las rutas de atención del CEM, la DEMUNA y la comisaría.'],prod:'Material distribuido, 3 charlas realizadas y rutas de atención difundidas.',resp:'Centro Emergencia Mujer; DEMUNA; Comisaría PNP; estudiantes de Trabajo Social.',rec:'Impresiones, megáfono o equipo de sonido, movilidad, refrigerios.',m:'Meses 5 a 10'}
+];
+var IND=[
+ ['1 · Acceso a salud','Porcentaje de adultos mayores atendidos en las campañas respecto a los convocados','(N.º atendidos / N.º convocados) × 100','80 %','Registros de atención; informe de la Red de Salud','Al cierre de cada campaña'],
+ ['2 · Protección social','Porcentaje de casos orientados que inician o concluyen su trámite de Pensión 65 o seguro de salud','(N.º con trámite iniciado o concluido / N.º orientados) × 100','70 %','Fichas de caso; reporte de Pensión 65 y Municipalidad','Mensual'],
+ ['3 · Participación','Adultos mayores que participan regularmente en talleres y encuentros','Conteo de participantes con asistencia a 4 o más sesiones','30 personas','Listas de asistencia; fotografías; actas','Por taller'],
+ ['4 · Apoyo familiar y redes','Familias capacitadas y adultos mayores que reciben visitas de compañía','Conteo de familias asistentes y de visitas registradas','40 familias y 20 adultos mayores','Listas de asistencia; fichas de visita domiciliaria','Mensual'],
+ ['5 · Coordinación','Reuniones de la mesa técnica realizadas y acuerdos cumplidos','(N.º acuerdos cumplidos / N.º asumidos) × 100. Base: 0 reuniones','10 reuniones y 80 % de acuerdos','Actas y plan de trabajo','Mensual'],
+ ['6 · Derechos y buen trato','Porcentaje de participantes que identifican sus derechos y las rutas de atención tras las charlas','(N.º que responde correctamente / N.º participantes) × 100','75 %','Cuestionario breve antes y después; listas de asistencia','Por charla']
+];
+var BUD=[['Movilidad','Transporte del equipo para campañas, visitas y charlas en comunidades','4 viajes × S/ 50.00',200],['Material informativo','Afiches, trípticos y volantes bilingües (aimara y castellano)','400 unidades × S/ 1.50',600],['Material de talleres','Papelería, materiales de artesanía y útiles para 10 talleres','10 talleres × S/ 100.00',1000],['Refrigerios','Refrigerio para participantes en campañas, talleres y encuentros','300 personas × S/ 5.00',1500],['Impresiones y fichas','Fichas de caso, de visita domiciliaria, listas y cuestionarios','150 juegos × S/ 2.00',300],['Identificación de voluntarios','Polos o credenciales para la red de jóvenes voluntarios','15 unidades × S/ 25.00',375],['Apoyo de traducción','Intérprete aimara en visitas, charlas y campañas','6 jornadas × S/ 60.00',360],['Equipo de sonido','Alquiler de equipo de sonido y megáfono para charlas','3 días × S/ 80.00',240],['Imprevistos','Gastos no previstos (aprox. 5 %)','Global',150]];
+var RK=[
+ {p:3,i:3,t:'Poca asistencia por distancia, frío, falta de movilidad o cansancio.',pre:'Convocar con anticipación con autoridades comunales y juntas vecinales; horarios con menos frío; actividades cerca de donde viven; avisar a las familias.',si:'Reprogramar o repetir la convocatoria; atender en casa a quien no pueda desplazarse.',re:'Estudiantes de Trabajo Social; autoridades comunales.'},
+ {p:2,i:3,t:'La Red de Salud, el Hospital o el Centro de Salud Mental no tienen personal o no confirman fechas.',pre:'Coordinar desde el mes 1 con solicitud formal; fechas y alternativas por escrito; compromisos en actas de la mesa técnica.',si:'Cambiar a charlas de orientación y derivar al establecimiento de salud más cercano.',re:'Estudiantes; Red de Salud (por confirmar).'},
+ {p:2,i:2,t:'Los trámites de Pensión 65 o seguro de salud se demoran, o no se cumplen los requisitos.',pre:'Lista clara de documentos; ficha de caso con seguimiento; reunión con Desarrollo Social; explicar que el plan orienta y no garantiza el beneficio.',si:'Derivar a la municipalidad (DEMUNA y OMAPED según el caso) y dejar el caso registrado.',re:'Trabajadores sociales; Pensión 65 y Municipalidad (por confirmar).'},
+ {p:2,i:3,t:'La información o la atención no se comprende por la barrera del idioma aimara.',pre:'Materiales bilingües probados con personas mayores; intérprete aimara (en el presupuesto); apoyo de jóvenes bilingües.',si:'Explicar de forma oral con apoyo de la autoridad comunal o de un familiar de confianza.',re:'Estudiantes; intérprete aimara.'},
+ {p:2,i:2,t:'Los jóvenes voluntarios abandonan la red o no alcanzan en número, y las visitas pierden continuidad.',pre:'Coordinar con instituciones educativas; capacitar; rotar tareas; reconocer su aporte con credenciales; acompañarlos con la docente.',si:'Reclutar nuevos voluntarios y redistribuir las visitas.',re:'Estudiantes y docente; instituciones educativas.'},
+ {p:2,i:2,t:'Familias y cuidadores no asisten a los talleres por trabajo, migración o falta de tiempo.',pre:'Horarios flexibles (fines de semana o días de feria); invitar con las juntas vecinales; llamar a familiares que viven fuera.',si:'Sesiones breves o visitas a las familias que no puedan asistir.',re:'Estudiantes; juntas vecinales.'},
+ {p:2,i:3,t:'La mesa técnica no se conforma o no se mantiene por cambios de autoridades o falta de interés.',pre:'Convocar formalmente desde el inicio; acuerdos y responsables en actas; reuniones mensuales cortas; vincular con la MCLCP.',si:'Reunirse con cada institución por separado y presentar informes breves a sus autoridades.',re:'Municipalidad Provincial; Desarrollo Social; MCLCP (por confirmar).'},
+ {p:2,i:3,t:'Se detectan situaciones de maltrato, abandono o riesgo, o se maneja mal la información personal.',pre:'Consentimiento informado y confidencialidad; registrar solo los datos necesarios; acordar antes la ruta de derivación con CEM, DEMUNA, comisaría y salud.',si:'Derivar el caso de inmediato por la ruta acordada e informar a la docente.',re:'Trabajadores sociales; CEM; DEMUNA; Comisaría PNP.'},
+ {p:1,i:3,t:'Accidentes o malestar de las personas mayores durante las actividades (frío, altura, caídas).',pre:'Lugares seguros y accesibles; descansos y refrigerios; acompañantes; conocer el establecimiento de salud más cercano.',si:'Primeros auxilios básicos y traslado al establecimiento de salud.',re:'Estudiantes; personal de salud.'},
+ {p:2,i:3,t:'El presupuesto (S/ 4 725) es insuficiente o no se consigue; movilidad prevé pocos viajes.',pre:'Priorizar acciones de bajo costo; usar locales comunales o municipales; pedir apoyo en especie; revisar movilidad antes de ejecutar.',si:'Reducir el número de talleres o campañas y mantener las de mayor impacto.',re:'Estudiantes; municipalidad e instituciones (por confirmar).'},
+ {p:2,i:2,t:'Los responsables son estudiantes y el plan dura 10 meses: pueden coincidir exámenes, vacaciones u otras tareas.',pre:'Cronograma flexible; repartir roles; compartir tareas con voluntarios y con la docente.',si:'Reprogramar actividades y asignar responsables.',re:'Estudiantes y docente.'},
+ {p:2,i:2,t:'Desconfianza o rechazo de algunas personas mayores a ser visitadas, registradas o atendidas (por ejemplo, estigma en salud mental).',pre:'Presentarse con autoridades comunales; explicar con calma el propósito; respetar la medicina tradicional y a los sabios comunitarios; no presionar.',si:'Dar más tiempo, insistir solo si la persona lo desea y respetar su decisión.',re:'Trabajadores sociales; autoridades comunales.'},
+ {p:2,i:2,t:'Las líneas de base figuran "por levantar" y las metas pueden resultar poco realistas.',pre:'Registro participativo en los meses 1 y 2; ajustar las metas con esos datos antes de ejecutar.',si:'Revisar las metas con el grupo y la docente, y registrar el ajuste.',re:'Estudiantes.'}
+];
+var ETICA=[['Respeto a la dignidad y los derechos humanos','Todas las personas reciben respeto, igualdad y consideración, sin importar edad, género, condición económica, procedencia, discapacidad o situación social.'],['Participación voluntaria e informada','Se explica la finalidad, los procedimientos y los beneficios esperados, y cada persona decide libremente si participa.'],['Confidencialidad y protección de la información','Los datos personales se usan solo para fines académicos y sociales. No se divulga información que identifique a alguien sin su autorización.'],['No discriminación e igualdad de oportunidades','Trato equitativo: nadie queda excluido por razones personales, culturales, económicas o sociales.'],['Responsabilidad profesional y transparencia','Honestidad, compromiso y respeto, sin generar falsas expectativas sobre los resultados o beneficios.'],['Respeto a la cultura y las costumbres locales','Se consideran prácticas, valores y formas de organización de la comunidad, con diálogo intercultural y sin imponer decisiones externas.']];
+var ACC=[['Accesibilidad física','Espacios seguros, adecuados y de fácil acceso, pensando en personas con discapacidad, adultos mayores y movilidad reducida.'],['Accesibilidad comunicacional','Lenguaje claro y sencillo, con materiales visuales, explicaciones orales y recursos adaptados a la población.'],['Accesibilidad cultural y lingüística','Se respeta la diversidad cultural y lingüística. Se usa la lengua local (aimara) cuando facilita la comprensión y la participación.'],['Accesibilidad económica','Participar no debe ser una carga: se buscan alternativas que reduzcan gastos de transporte, materiales u otros costos.'],['Flexibilidad en horarios','Los horarios consideran las responsabilidades laborales, familiares y comunitarias de los participantes.'],['Inclusión y participación activa','Todas las personas pueden opinar, compartir experiencias y contribuir a las decisiones de la intervención.']];
+
+/* ---------- render ---------- */
+function $(id){return document.getElementById(id)}
+$('idx').innerHTML=INDEX.map(function(x){return '<button type="button" data-go="'+(x[0]-1)+'"><span>'+x[0]+'</span>'+esc(x[1])+'</button>'}).join('');
+(function(){var h='';for(var i=0;i<100;i++){h+='<i class="'+(i<13?'on':i==13?'half':'')+'" style="animation-delay:'+(i*12)+'ms"></i>'}$('people').innerHTML=h})();
+
+function tabset(tabsEl,panelsEl,tabLabels,panelHtml,onShow){
+  tabsEl.innerHTML=tabLabels.map(function(l,i){return '<button class="tab" role="tab" type="button" aria-selected="'+(i==0)+'" data-i="'+i+'">'+esc(l)+'</button>'}).join('');
+  panelsEl.innerHTML=panelHtml.map(function(h,i){return '<div class="panel" role="tabpanel"'+(i?' hidden':'')+'>'+h+'</div>'}).join('');
+  tabsEl.addEventListener('click',function(e){var b=e.target.closest('.tab');if(!b)return;var k=+b.dataset.i;
+    [].forEach.call(tabsEl.children,function(t,j){t.setAttribute('aria-selected',j==k)});
+    [].forEach.call(panelsEl.children,function(p,j){p.hidden=j!=k});
+    if(onShow)onShow(panelsEl.children[k]);});
+}
+function fillMeters(root){[].forEach.call(root.querySelectorAll('.meter i'),function(i){i.style.width='0';void i.offsetWidth;i.style.width=i.dataset.w+'%'})}
+tabset($('evTabs'),$('evPanels'),EV.map(function(e){return e.t}),EV.map(function(e){
+  return '<div class="grid">'+e.items.map(function(it){return '<div class="card"><div class="big" style="font-size:clamp(1.8rem,4vw,2.8rem)">'+it[0]+'</div><p style="margin-top:8px;color:var(--fg)">'+it[1]+'</p><div class="meter"><i data-w="'+it[2]+'"></i></div></div>'}).join('')+'</div><p class="lead" style="margin-top:14px"><b style="color:var(--fg)">Lectura:</b> '+e.note+'</p>';
+}),fillMeters);
+
+tabset($('obTabs'),$('obPanels'),OB.map(function(o){return o.t}),OB.map(function(o){
+  return '<div class="wrap" style="gap:14px;min-height:0"><p class="lead" style="color:var(--fg)">'+o.obj+'</p>'+
+  '<div class="shift"><div><b>Hoy</b>'+o.de+'</div><span class="arr" aria-hidden="true">&#8594;</span><div><b>Cambio que se busca</b>'+o.a+'</div></div>'+
+  '<div class="card"><h3>Meta</h3>'+o.metas.map(function(m){return '<div class="mrow" style="margin-top:10px"><div class="lab"><span>'+m[0]+'</span><span>al menos '+m[1]+' %</span></div><div class="meter"><i data-w="'+m[1]+'"></i></div></div>'}).join('')+'<p style="margin-top:12px"><b style="color:var(--fg)">Justificación:</b> '+o.just+'</p></div>'+
+  '<div class="card"><h3>Resultados esperados</h3><ul style="margin:0;padding-left:18px;color:var(--muted)">'+o.res.map(function(r){return '<li>'+r+'</li>'}).join('')+'</ul></div></div>';
+}),fillMeters);
+
+$('cmpBody').innerHTML=CMP.map(function(r){return '<tr><td>'+r[0]+'</td><td class="c1">'+r[1]+'</td><td class="c2">'+r[2]+'</td></tr>'}).join('');
+document.addEventListener('click',function(e){var b=e.target.closest('[data-cmp]');if(!b)return;var t=$('cmp');
+  t.className='c1 c2'+(b.dataset.cmp=='both'?'':' '+b.dataset.cmp);
+  [].forEach.call(b.parentNode.children,function(x){x.setAttribute('aria-selected',x===b)});});
+
+/* gantt */
+(function(){var g=$('gantt'),h='<div></div>';for(var m=1;m<=10;m++)h+='<div class="gh">M'+m+'</div>';
+ ACT.forEach(function(a,i){h+='<button class="glab" type="button" data-act="'+i+'">'+a.n+'</button>'+
+  '<button class="gbar" type="button" data-act="'+i+'" style="grid-column:'+(a.a+1)+' / '+(a.b+2)+';animation-delay:'+(i*90)+'ms" aria-label="'+esc(a.n)+', '+a.m+'" aria-pressed="false"></button>';
+  /* fila: la etiqueta ocupa la columna 1 y la barra su rango; se fuerza fila propia */
+ });g.innerHTML=h;
+ var rows=g.querySelectorAll('.glab,.gbar');
+ [].forEach.call(g.querySelectorAll('.glab'),function(l,i){l.style.gridRow=(i+2);l.style.gridColumn=1});
+ [].forEach.call(g.querySelectorAll('.gbar'),function(b,i){b.style.gridRow=(i+2)});
+})();
+function showAct(i){var a=ACT[i];
+ [].forEach.call(document.querySelectorAll('.gbar'),function(b,j){b.setAttribute('aria-pressed',j==i)});
+ $('gdet').innerHTML='<span class="tag">'+a.m+'</span><h3 style="margin-top:8px">'+esc(a.obj)+'</h3><p style="margin-top:4px;color:var(--fg)"><b>Estrategia:</b> '+esc(a.est)+'</p><dl><dt>Actividades</dt><dd><ul>'+a.acts.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></dd><dt>Productos</dt><dd>'+esc(a.prod)+'</dd><dt>Responsables propuestos</dt><dd>'+esc(a.resp)+'</dd><dt>Recursos</dt><dd>'+esc(a.rec)+'</dd></dl>';}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-act]');if(b)showAct(+b.dataset.act)});
+showAct(0);
+
+$('inds').innerHTML=IND.map(function(x){return '<div class="card hover ind"><span class="tag" style="align-self:flex-start">'+x[0]+'</span><div class="goal">'+x[3]+'</div><p style="color:var(--fg);font-weight:600;font-size:.95rem">'+x[1]+'</p><span class="base tag" style="align-self:flex-start">Línea de base: por levantar</span><dl><dt>Cómo se mide</dt><dd>'+x[2]+'</dd><dt>Fuente</dt><dd>'+x[4]+'</dd><dt>Frecuencia</dt><dd>'+x[5]+'</dd></dl></div>'}).join('');
+/* línea base del indicador 5 es 0 reuniones: ya se indica en "cómo se mide" */
+
+/* presupuesto */
+(function(){var mx=1500,tot=0;BUD.forEach(function(b){tot+=b[3]});
+ $('budget').innerHTML=BUD.map(function(b,i){return '<button class="brow" type="button" data-bud="'+i+'" aria-pressed="false"><span style="font-weight:600;font-size:.92rem">'+b[0]+'</span><span class="t"><i data-w="'+(b[3]/mx*100)+'"></i></span><b>S/ '+fmt(b[3],2).replace(',','.')+'</b></button>'}).join('');
+ window.__tot=tot;})();
+function showBud(i){var b=BUD[i];[].forEach.call(document.querySelectorAll('.brow'),function(r,j){r.setAttribute('aria-pressed',j==i)});
+ $('bdet').innerHTML='<h3>'+b[0]+' · S/ '+fmt(b[3],2).replace(',','.')+'</h3><p>'+b[1]+'.</p><p style="margin-top:6px"><b style="color:var(--fg)">Cálculo:</b> '+b[2]+(b[3]?' = '+(Math.round(b[3]/window.__tot*1000)/10).toString().replace('.',',')+' % del total':'')+'</p>';}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-bud]');if(b)showBud(+b.dataset.bud)});
+showBud(3);
+function fillBud(){[].forEach.call(document.querySelectorAll('.brow .t i'),function(i){i.style.width='0';void i.offsetWidth;i.style.width=i.dataset.w+'%'})}
+
+/* riesgos */
+(function(){
+ var h='<div class="ax"></div><div class="ax">Impacto bajo (1)</div><div class="ax">Impacto medio (2)</div><div class="ax">Impacto alto (3)</div>';
+ for(var p=3;p>=1;p--){h+='<div class="ax">Probabilidad '+(p==3?'alta':p==2?'media':'baja')+' ('+p+')</div>';
+  for(var i=1;i<=3;i++){var lv=p*i,c=lv>=6?'hi':lv>=3?'mid':'lo';
+   var chips=RK.map(function(r,k){return r.p==p&&r.i==i?'<button class="chip" type="button" data-rk="'+k+'" aria-pressed="false" aria-label="Riesgo '+(k+1)+'">'+(k+1)+'</button>':''}).join('');
+   h+='<div class="cell '+c+'" title="Nivel '+lv+'">'+chips+'</div>';}}
+ $('rk').innerHTML=h;})();
+function showRk(i){var r=RK[i],lv=r.p*r.i,c=lv>=6?'hi':lv>=3?'mid':'lo',n=lv>=6?'Alto':lv>=3?'Medio':'Bajo';
+ [].forEach.call(document.querySelectorAll('.chip'),function(x){x.setAttribute('aria-pressed',+x.dataset.rk==i)});
+ $('rdet').innerHTML='<span class="lvl '+c+'">Riesgo '+(i+1)+' · Nivel '+n+' ('+lv+')</span><h3>'+esc(r.t)+'</h3><h4>Prevención</h4><p>'+esc(r.pre)+'</p><h4>Si ocurre</h4><p>'+esc(r.si)+'</p><h4>Responsable propuesto</h4><p>'+esc(r.re)+'</p>';}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-rk]');if(b)showRk(+b.dataset.rk)});
+showRk(0);
+
+function kcards(id,data,cls){$(id).innerHTML=data.map(function(d,i){return '<div class="card hover k '+cls+'"><div class="ltr">'+'abcdef'[i]+'</div><div><h3 style="font-size:1rem">'+d[0]+'</h3><p>'+d[1]+'</p></div></div>'}).join('')}
+kcards('etica',ETICA,'');kcards('acces',ACC,'acc');
+
+/* pendiente */
+(function(){var el=$('pend');el.innerHTML=PEND.map(function(t,i){return '<button class="pend" type="button" aria-pressed="false" data-pd="'+i+'"><span class="box">&#10003;</span><span class="tx">'+t+'</span></button>'}).join('');
+ function upd(){var n=el.querySelectorAll('[aria-pressed="true"]').length;$('pendCount').textContent=n==0?'0 de 6 datos levantados.':n==6?'Los 6 datos están levantados: ya se pueden ajustar las metas.':n+' de 6 datos levantados.'}
+ el.addEventListener('click',function(e){var b=e.target.closest('.pend');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!='true');upd()});upd();})();
+
+/* ---------- navegación ---------- */
+function count(el){var to=parseFloat(el.dataset.to),d=+(el.dataset.dec||0);
+ if(reduce){el.textContent=fmt(to,d);return}
+ var t0=performance.now(),D=1100;(function f(t){var k=Math.min(1,(t-t0)/D),v=to*(1-Math.pow(1-k,3));el.textContent=fmt(v,d);if(k<1)requestAnimationFrame(f)})(t0);}
+function enter(i){var s=slides[i];s.classList.remove('anim');void s.offsetWidth;s.classList.add('anim');
+ [].forEach.call(s.querySelectorAll('.count'),count);
+ var p=s.querySelector('.panel:not([hidden])');if(p)fillMeters(p);
+ if(s.querySelector('#budget'))fillBud();
+ if(s.querySelector('.cover'))s.querySelector('.cover').scrollTop=0;}
+function setCur(i){if(i==cur)return;cur=i;
+ $('prog').style.width=((i+1)/slides.length*100)+'%';
+ $('where').innerHTML='<b>'+(i+1)+' / '+slides.length+'</b> · '+esc(slides[i].dataset.title);
+ $('prev').disabled=i==0;$('next').disabled=i==slides.length-1;
+ try{history.replaceState(null,'','#d'+(i+1))}catch(e){}
+ enter(i);}
+function go(i){i=Math.max(0,Math.min(slides.length-1,i));deck.scrollTo({left:i*deck.clientWidth,behavior:reduce?'auto':'smooth'});setCur(i)}
+var raf;deck.addEventListener('scroll',function(){cancelAnimationFrame(raf);raf=requestAnimationFrame(function(){setCur(Math.round(deck.scrollLeft/deck.clientWidth))})});
+window.addEventListener('resize',function(){deck.scrollTo({left:cur*deck.clientWidth})});
+$('prev').onclick=function(){go(cur-1)};$('next').onclick=function(){go(cur+1)};
+$('toIndex').onclick=function(){go(1)};$('restart').onclick=function(){go(0)};
+document.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(b)go(+b.dataset.go)});
+document.addEventListener('keydown',function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))return;
+ if(e.key=='ArrowRight'||e.key=='PageDown'){e.preventDefault();go(cur+1)}
+ else if(e.key=='ArrowLeft'||e.key=='PageUp'){e.preventDefault();go(cur-1)}
+ else if(e.key=='Home'){go(0)}else if(e.key=='End'){go(slides.length-1)}});
+$('theme').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme')=='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);r.setAttribute('data-theme',d?'light':'dark')};
+var m=/^#d(\d+)$/.exec(location.hash||'');var start=m?Math.min(slides.length,Math.max(1,+m[1]))-1:0;
+cur=-1;setCur(start);if(start)deck.scrollTo({left:start*deck.clientWidth});
+})();
+</script>
+
+</body></html>
